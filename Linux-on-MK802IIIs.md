@@ -1,6 +1,6 @@
 ## Getting root
 
-MK802IIIs camed rooted so we only needed a virtual terminal app for Android.
+MK802IIIs came rooted so we only needed a virtual terminal app for Android.
 
 We are using FLOSS [ConnectBot app](https://code.google.com/p/connectbot/) from [Fdroid](https://f-droid.org/)
 
