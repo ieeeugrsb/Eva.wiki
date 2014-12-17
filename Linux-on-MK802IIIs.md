@@ -21,4 +21,6 @@ We are using Linux 3.0.36+ and Picuntu 0.9 currently, but we will try to install
 ### Getting a _rootfs_
 
 ## Connecting to the internet
+Driver module for MT5931 WiFi module, the one included in the MK802IIIs, is not mainlined on Linux. 
 
+We have found the driver code *insert URL* but we have not succeeded installing this driver in the minicomputer.
