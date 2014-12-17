@@ -1,9 +1,9 @@
-[Home](Home)
+**[Home](Home)**
 
-Workgroups:
+**Workgroups:**
 
-* [Object recognition](Object-recognition)
+* **[Object recognition](Object-recognition)**
 
-* [Quadcopter control](Quadcopter-control)
+* **[Quadcopter control](Quadcopter-control)**
 
-* [Structure](Structure)
+* **[Structure](Structure)**
