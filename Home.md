@@ -6,7 +6,7 @@ Object location information is sent to [Wall-E autonomous robotic arm](https://g
 
 ### Object Recognition
 
-Members: [@rafael1193](https://github.com/rafael1193/) and [@edufc14](https://github.com/rafael1193/)
+Members: [@rafael1193](https://github.com/rafael1193/) and [@edufc14](https://github.com/edufc14/)
 
 ### Structure
 
