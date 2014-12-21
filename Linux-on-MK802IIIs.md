@@ -12,13 +12,14 @@ Because the are hundreds (if not thousands) of different ARM devices with their 
 
 Linux kernel and modules (_drivers_) are compiled ad-hoc for each type of device and distributed separately from user-space programs. The so-called _rootfs_ that contains software built for ARM architecture and are compatible with every ARM device.
 
-Kernel and rootfs are interchangeable. There are available on the internet two (modified) versions of Linux that can run on the MK802IIIs: 3.0.8+ and 3.0.36+. The most used rootfs for our device is Picuntu 0.9, a modified version of Ubuntu 12.10.
+Kernel and rootfs are interchangeable. There are two (modified) versions of Linux that can run on the MK802IIIs available on the internet: 3.0.8+ and 3.0.36+. The most used rootfs for our device is Picuntu 0.9, a modified version of Ubuntu 12.10.
 
 We are using Linux 3.0.36+ and Picuntu 0.9 currently, but we will try to install a more recent version of Ubuntu or [another ARM-compatible distribution](http://hwswbits.blogspot.com.es/2013/11/your-own-official-linux-distro-in-sd.html) as Debian, [openSUSE](http://hwswbits.blogspot.com.es/2013/12/opensuse-for-rockchip-arm-devices.html) or Fedora.
 
 ### Writing Linux kernel into device NAND
 
-Kernel in some ARM devices is not located in /boot folder but in an internal NAND memory. There is an application called RKFlashtool that can do this operation from a PC. RKFlashtool is command-line based but there is also a GUI called [RKFlashtool-GUI](https://github.com/Enverbalalic/RKFlashtool-GUI).
+Kernel in some ARM devices is not located in /boot folder but in an internal NAND memory. MK802IIIs, based on RK3066 SoC, is one of these devices.
+An application called RKFlashtool is needed for writing Linux into NAND from a PC. RKFlashtool is command-line based but there is also a GUI called [RKFlashtool-GUI](https://github.com/Enverbalalic/RKFlashtool-GUI).
 
 http://hwswbits.blogspot.com.es/2013/10/booting-to-linux-instead-of-android.html
 
