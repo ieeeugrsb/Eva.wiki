@@ -18,6 +18,8 @@ We are using Linux 3.0.36+ and Picuntu 0.9 currently, but we will try to install
 
 ### Writing Linux kernel into device NAND
 
+Kernel in some ARM devices is not located in /boot folder but in an internal NAND memory. There is an application called RKFlashtool that can do this operation from a PC. RKFlashtool is command-line based but there is also a GUI called [RKFlashtool-GUI](https://github.com/Enverbalalic/RKFlashtool-GUI).
+
 http://hwswbits.blogspot.com.es/2013/10/booting-to-linux-instead-of-android.html
 
 ### Getting a _rootfs_
