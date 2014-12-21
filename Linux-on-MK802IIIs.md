@@ -1,6 +1,6 @@
 ## Getting root
 
-MK802IIIs came rooted so we only needed a virtual terminal app for Android.
+MK802IIIs came rooted so we only needed a virtual terminal app for Android. Just in case of needing root, follow [this instructions](http://hwswbits.blogspot.com.es/2013/09/root-rockchip-stickstablets-from-linux.html).
 
 We are using FLOSS [ConnectBot app](https://code.google.com/p/connectbot/) from [Fdroid](https://f-droid.org/)
 
@@ -14,13 +14,22 @@ Linux kernel and modules (_drivers_) are compiled ad-hoc for each type of device
 
 Kernel and rootfs are interchangeable. There are available on the internet two (modified) versions of Linux that can run on the MK802IIIs: 3.0.8+ and 3.0.36+. The most used rootfs for our device is Picuntu 0.9, a modified version of Ubuntu 12.10.
 
-We are using Linux 3.0.36+ and Picuntu 0.9 currently, but we will try to install a more recent version of Ubuntu or another ARM-compatible distribution as Debian, openSUSE or Fedora.
+We are using Linux 3.0.36+ and Picuntu 0.9 currently, but we will try to install a more recent version of Ubuntu or [another ARM-compatible distribution](http://hwswbits.blogspot.com.es/2013/11/your-own-official-linux-distro-in-sd.html) as Debian, [openSUSE](http://hwswbits.blogspot.com.es/2013/12/opensuse-for-rockchip-arm-devices.html) or Fedora.
 
 ### Writing Linux kernel into device NAND
 
 ### Getting a _rootfs_
 
 ## Connecting to the internet
+
 Driver module for MT5931 WiFi module, the one included in the MK802IIIs, is not mainlined on Linux. 
 
-We have found the driver code *insert URL* but we have not succeeded installing this driver in the minicomputer.
+We have found the [driver code and](https://github.com/RubCaj/MK802IIIS/tree/master/mt5931_src/drivers/net/wireless/mt5931) [install instructions](https://github.com/aloksinha2001/picuntu-3.0.8-alok/issues/2#issuecomment-19883047) but we have not succeeded installing this driver in the minicomputer.
+
+Maybe we could try with this .ko files:
+
+* https://github.com/VeronicaEC/veronicaec.github.io/tree/master/MK808/Rockchip_TOOLS/Modules_RK3066
+
+## Bluetooth
+
+MK802IIIs includes a Mediatek MT6622 bluetooth module. Eva doesn't need bluetooth communication, but we have found a [linux driver code](https://github.com/usumfabricae/MT6622_hciattach)
