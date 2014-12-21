@@ -18,6 +18,8 @@ We are using Linux 3.0.36+ and Picuntu 0.9 currently, but we will try to install
 
 ### Writing Linux kernel into device NAND
 
+http://hwswbits.blogspot.com.es/2013/10/booting-to-linux-instead-of-android.html
+
 ### Getting a _rootfs_
 
 ## Connecting to the internet
@@ -26,9 +28,7 @@ Driver module for MT5931 WiFi module, the one included in the MK802IIIs, is not 
 
 We have found the [driver code and](https://github.com/RubCaj/MK802IIIS/tree/master/mt5931_src/drivers/net/wireless/mt5931) [install instructions](https://github.com/aloksinha2001/picuntu-3.0.8-alok/issues/2#issuecomment-19883047) but we have not succeeded installing this driver in the minicomputer.
 
-Maybe we could try with this .ko files:
-
-* https://github.com/VeronicaEC/veronicaec.github.io/tree/master/MK808/Rockchip_TOOLS/Modules_RK3066
+Maybe we could try with .ko files from [here](https://github.com/VeronicaEC/veronicaec.github.io/tree/master/MK808/Rockchip_TOOLS/Modules_RK3066) or compile [this kernel](https://github.com/usumfabricae/Linux3188).
 
 ## Bluetooth
 
