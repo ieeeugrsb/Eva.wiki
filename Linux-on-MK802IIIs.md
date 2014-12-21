@@ -19,7 +19,9 @@ We are using Linux 3.0.36+ and Picuntu 0.9 currently, but we will try to install
 ### Writing Linux kernel into device NAND
 
 Kernel in some ARM devices is not located in /boot folder but in an internal NAND memory. MK802IIIs, based on RK3066 SoC, is one of these devices.
-An application called RKFlashtool is needed for writing Linux into NAND from a PC. RKFlashtool is command-line based but there is also a GUI called [RKFlashtool-GUI](https://github.com/Enverbalalic/RKFlashtool-GUI).
+An application called [RKFlashtool](https://github.com/neo-technologies/rkflashtool) is needed for writing Linux into NAND from a PC. RKFlashtool is command-line based but there is also a GUI called [RKFlashtool-GUI](https://github.com/Enverbalalic/RKFlashtool-GUI).
+
+Linux kernel compilation instructions: http://hwswbits.blogspot.com.es/2013/03/compiling-picuntu-kernel-ubuntu-linux.html
 
 http://hwswbits.blogspot.com.es/2013/10/booting-to-linux-instead-of-android.html
 
@@ -36,3 +38,11 @@ Maybe we could try with .ko files from [here](https://github.com/VeronicaEC/vero
 ## Bluetooth
 
 MK802IIIs includes a Mediatek MT6622 bluetooth module. Eva doesn't need bluetooth communication, but we have found a [linux driver code](https://github.com/usumfabricae/MT6622_hciattach)
+
+## GPU
+
+MK802IIIs has a Mali 400 GPU.
+
+Not tested install instructions:
+
+* http://hwswbits.blogspot.in/2013/04/3d-hw-acceleration-on-picuntu-linux.html
