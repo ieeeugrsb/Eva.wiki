@@ -18,6 +18,8 @@ We are using Linux 3.0.36+ and Picuntu 0.9 currently, but we will try to install
 
 ### Writing Linux kernel into device NAND
 
+*[Detailed information about Linux on NAND](http://linux-rockchip.info/mw/index.php?title=Linux_on_NAND)*
+
 Kernel in some ARM devices is not located in /boot folder but in an internal NAND memory. MK802IIIs, based on RK3066 SoC, is one of these devices.
 An application called [RKFlashtool](https://github.com/neo-technologies/rkflashtool) is needed for writing Linux into NAND from a PC. RKFlashtool is command-line based but there is also a GUI called [RKFlashtool-GUI](https://github.com/Enverbalalic/RKFlashtool-GUI).
 
