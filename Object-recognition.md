@@ -5,4 +5,4 @@ Object recognition is a main workgroup of the Eva project. Its work consists on 
 
 ## Task summary
 
-* [Install GNU/Linux] (Linux-on-MK802IIIs)
+* [Install GNU/Linux] (Linux-in-the-MK802IIIs)
