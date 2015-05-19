@@ -6,3 +6,4 @@ Object recognition is a main workgroup of the Eva project. Its work consists on 
 ## Task summary
 
 * [Install GNU/Linux] (Linux-in-the-MK802IIIs)
+* [Camera calibration] (Camera-calibration)
