@@ -1,6 +1,6 @@
 ## Getting root
 
-MK802IIIs came rooted so we only needed a virtual terminal app for Android. Just in case of needing root, follow [this instructions](http://hwswbits.blogspot.com.es/2013/09/root-rockchip-stickstablets-from-linux.html).
+[MK802IIIs](MK802IIIs-computer) came rooted so we only needed a virtual terminal app for Android. Just in case of needing root, follow [this instructions](http://hwswbits.blogspot.com.es/2013/09/root-rockchip-stickstablets-from-linux.html).
 
 We are using FLOSS [ConnectBot app](https://code.google.com/p/connectbot/) from [Fdroid](https://f-droid.org/)
 
