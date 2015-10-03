@@ -1,4 +1,4 @@
-**AUTONAVx Autonomous Navigation for Flying Robots** es un curso MOOC gratuito ofrecido en la plataforma [edX](https://edx.org) por *Technische Universität München*. En el curso se tratan todos los conceptos teóricos necesarios para la construcción de drones mediante vídeos y ejercicios en *python*. Hemos recopilado los enlaces a los vídeos del curso.
+[**AUTONAVx Autonomous Navigation for Flying Robots**](https://www.edx.org/course/autonomous-navigation-flying-robots-tumx-autonavx-0) es un curso MOOC gratuito ofrecido en la plataforma [edX](https://edx.org) por *Technische Universität München*. En el curso se tratan todos los conceptos teóricos necesarios para la construcción de drones mediante vídeos y ejercicios en *python*. Dado que el curso ya ha terminado y se cerrará pronto, hemos recopilado los enlaces de los vídeos para futuras consultas.
 
 ## Introduction
 * [Lecture 1.1: Welcome](https://www.youtube.com/watch?v=dLDzc7F6B8o)
