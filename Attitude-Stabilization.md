@@ -6,7 +6,7 @@ In aviation the 3 possible rotations are:
 * *Pitch*: rotation around an axis perpendicular to the roll axis an in the same plane of the aircraft.
 * *Yaw*: rotation around an axis vertical to the aircraft as given by the right-hand rule. Changing it doesn't produce any displacement but a change in direction the aircraft is moving on. It is also known as *heading*
 
-The principal characteristic of rotorcrafts is that they can stand on air in a fixed spot, if it's attitude angles are stabilized and a sufficient thrust to compensate gravity is given.
+The principal characteristic of rotorcrafts is that they can stand on air in a fixed spot, if it's attitude angles are stabilized and a sufficient thrust is applied  to compensate gravity.
 
 To accomplish the task it is necessary to design a control law that can actuate on the four motors of the quadcopter so the it's attitude is asymptotically stable.
 
