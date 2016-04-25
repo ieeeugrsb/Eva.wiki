@@ -26,9 +26,9 @@ So the thrust applied to motors can be seen as a superposition of these actuatio
 
 ![actuation](http://mathurl.com/zr8kuuo.png)
 
-Where *u* are control effort for each actuation component and *m* the resulting thrust for each motor. The units depend on the range of valid inputs.
+Where *u* are control efforts for each actuation component and *m* the resulting thrust for each motor. The units depend on the range of valid inputs.
 
-Relationship between control effort and desired state can be done using several types of controllers. For we are using a PID strategy with three controllers, one for each control input.
+Relationship between control effort and desired state can be done using several types of controllers. For now we are using a PID strategy with three controllers, one for each control input.
 
 
 
