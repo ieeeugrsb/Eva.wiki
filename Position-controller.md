@@ -1,7 +1,3 @@
-# Position controller
-
-
-
 ## References
 
 * Backstepping and Sliding-mode Techniques Applied to an Indoor Micro Quadrotor: http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.149.4367&rep=rep1&type=pdf
