@@ -18,9 +18,13 @@ Before starting to work on Eva we recommend to watch the videos from [AUTONAVx e
 
 The Drone project members are:
 
+* [Rafael Bailón Ruiz] (https://github.com/rafael1193)
+* [Mustapha Bouziane] (https://github.com/Mus-B)
+* [Javier Vargas] (https://github.com/javivarguitas)
+
+Former project members:
+
 * [Sulaimane Mezzouji](https://github.com/smezzouji)
 * [Benito Palacios Sánchez](https://github.com/pleonex)
-* [Rafael Bailón Ruiz] (https://github.com/rafael1193)
 * Jesús Rodríguez Venzal
 * Sergio Rodríguez Venzal
-* Juan Antonio Serrano Vargas
